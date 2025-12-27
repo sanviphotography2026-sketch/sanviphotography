@@ -1,0 +1,105 @@
+{
+  "hero": {
+    "headline": "Capturing Stories Through Light & Motion",
+    "subtext": "Award-winning photographer and filmmaker specializing in weddings, portraits, and cinematic storytelling. Every frame tells a story.",
+    "videoUrl": "https://res.cloudinary.com/dinu3aecn/video/upload/v1766820083/Wedding_Trailer_I_Israa_Faizan_I_Samis_Studio_I_2025_I_4K_-_Samis_Studio_1080p_h264_nzodqm.mp4",
+    "ctaPrimary": "View Portfolio",
+    "ctaSecondary": "Book a Shoot"
+  },
+  "about": {
+    "name": "Aditya",
+    "title": "Photographer & Cinematographer",
+    "image": "https://res.cloudinary.com/dinu3aecn/image/upload/v1766820913/1766820778773_kqipwz.jpg",
+    "story": "With over 15 years of experience, I've dedicated my career to capturing authentic moments and transforming them into timeless visual narratives. My work has been featured in leading publications and has helped countless couples and brands tell their stories through the power of imagery and motion.",
+    "philosophy": "I believe that every moment holds a story waiting to be told. Through careful attention to light, composition, and emotion, I create images that don't just document—they evoke feeling and preserve memories for generations to come.",
+    "experience": "15",
+    "clients": "100"
+  },
+  "services": [
+    {
+      "id": "wedding",
+      "title": "Wedding Photography",
+      "description": "Comprehensive coverage of your special day with a blend of candid moments and artistic portraits.",
+      "startingPrice": "Contact for pricing",
+      "features": [
+        "Full day coverage",
+        "Second shooter included",
+        "Online gallery",
+        "Print rights"
+      ]
+    },
+    {
+      "id": "portrait",
+      "title": "Portrait Sessions",
+      "description": "Professional headshots, family portraits, and personal branding sessions.",
+      "startingPrice": "Contact for pricing",
+      "features": [
+        "1-2 hour session",
+        "Location of choice",
+        "20+ edited images",
+        "Online gallery"
+      ]
+    },
+    {
+      "id": "prewedding",
+      "title": "Pre wedding Shoots",
+      "description": "Pre wedding shoots are a great way to capture the love and excitement of the couple before their wedding day. It's a chance to get to know each other better and to create a beautiful album of memories.",
+      "startingPrice": "Contact for pricing",
+      "features": [
+        "2-3 hour session",
+        "20+ edited images",
+        "Online gallery"
+      ]
+    },
+    {
+      "id": "cinematic",
+      "title": "Cinematic Video Production",
+      "description": "Wedding films, brand videos, and short documentaries with cinematic quality.",
+      "startingPrice": "Contact for pricing",
+      "features": [
+        "4K footage",
+        "Color grading",
+        "Music licensing",
+        "Multiple deliverables"
+      ]
+    },
+    {
+      "id": "event",
+      "title": "Event Coverage",
+      "description": "Corporate events, celebrations, and special occasions captured with style.",
+      "startingPrice": "Contact for pricing",
+      "features": [
+        "Multi-hour coverage",
+        "Event highlights",
+        "Same-day previews",
+        "Full gallery"
+      ]
+    }
+  ],
+  "contact": {
+    "email": "sanviphotography2026.com",
+    "phone": "+91 9355604542",
+    "whatsapp": "+91 9355604542",
+    "address": "Delhi, India",
+    "bookingForm": {
+      "title": "Request Availability",
+      "subtitle": "Let's create something beautiful together. Fill out the form below and I'll get back to you within 24 hours."
+    }
+  },
+  "social": {
+    "instagram": "https://instagram.com/sv_stuideo_photographer94",
+    "youtube": "https://youtube.com/@SanviPhotography26"
+  },
+  "cloudinary": {
+    "cloudName": "dinu3aecn",
+    "photoFolders": {
+      "wedding": "photos/wedding",
+      "portraits": "photos/portraits",
+      "prewedding": "photos/prewedding",
+      "events": "photos/events",
+      "birthday": "photos/birthday",
+      "cinematic": "photos/cinematic"
+    },
+    "videoFolder": "videos"
+  }
+}
